@@ -60,7 +60,7 @@ public class Main {
             return scanner.nextInt();
 
         } catch (InputMismatchException e) {
-            throw new InputMismatchException("Invalid input");
+            throw new InputMismatchException("Invalid input, expecting int!");
         }
     }
 }
